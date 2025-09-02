@@ -1,0 +1,1 @@
+This project focuses on exploratory data analysis (EDA), feature engineering, and predictive modeling on a healthcare insurance dataset. The primary goal is to understand the factors influencing medical insurance charges (such as age, BMI, smoking habits, and region) and to build a predictive model for estimating charges based on customer attributes.
